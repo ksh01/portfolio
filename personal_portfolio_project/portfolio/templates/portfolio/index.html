@@ -1,0 +1,257 @@
+{% extends "portfolio/layout.html" %}
+{% load static %}
+{% block body %}
+<!-- <div data-spy="scroll" data-target="#navbar-example2" data-offset="0"> -->
+    <section class="home-main-container" id="home">
+        Hello!
+        <br>
+        I'm <span class="home-bold">Kartik Sharma</span>
+        <br>
+        <span class="home-img-wrapper">
+            <img class="home-img" src="{% static 'portfolio/img/lion.jpg' %}">
+        </span>
+        <div>
+            <a class="home-social" href="https://www.linkedin.com/in/kartik-sharma2001/">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a class="home-social" href="https://github.com/ksh01">
+                <i class="fa-brands fa-square-github"></i>
+            </a>
+            <a class="home-social" href="https://google.com/">
+                <i class="fa-solid fa-file-arrow-down"></i>
+            </a>
+        </div>
+    </section>
+    <hr id="about">
+    <section class="about-main-container">
+        <div class="section-title">
+            About
+        </div>
+
+        <div class="about-row">
+            <div class="about-column">
+                <p class="about-content">
+                    I am a Developer. I am an undergraduate student in my third year pursuing a degree in Computer Science with CO-OP at McMaster University, Canada.
+                </p>
+            </div>
+            
+            <div class="about-column">
+                Hi
+            </div>
+        </div>
+    </section>
+    <hr id="education">
+    <section class="about-main-container">
+        <div class="section-title">
+            Education
+        </div>
+        <div class="flex-container">
+            <div class="item">
+                <img src="{% static 'portfolio/img/McMaster_University_logo.svg' %}">
+            </div>
+            <div class="item boxed">
+                <div class="education-description">
+                    <div class="padding-head">
+                        <div class="head-name">
+                            McMaster University
+                        </div>
+                        <div class="grey-size">
+                            Hamilton, ON, Canada
+                        </div>
+                    </div>
+                    <div class="padding-head">
+                        <div class="education-size">
+                            Bachelor of Applied Science - BASc, Computer Science
+                        </div>
+        
+                        <div class="data-size">
+                            September 2020 - June 2025
+                        </div>
+                    </div>
+    
+                    <div class="padding-head-more">
+                        <div class="education-size">
+                            Clubs:
+                        </div>
+                        <div class="data-size">
+                            <ul>
+                                <li>Google DSC - Google Developer Student Clubs</li>
+                                <li>McMaster Artificial Intelligence Society</li>
+                            </ul>
+                        </div> 
+                    </div>    
+                </div>        
+            </div>
+        </div>
+    </section>
+    <hr id="skills">
+    <section class="about-main-container box-container">
+        <div class="section-title">
+            Skills
+        </div>
+        <div class="about-content table-row">
+            <div class="table-column">
+                <table>
+                    <tr>
+                        <th>Programming Languages</th>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                    </tr>
+                    <tr>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>Haskell</td>
+                    </tr>
+                    <tr>
+                        <td>ELM</td>
+                    </tr>
+                    <tr>
+                        <td>Go</td>
+                    </tr>
+                    <tr>
+                        <td>Borland C++</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="table-column">
+                <table>
+                    <tr>
+                        <th>Databases</th>
+                    </tr>
+                    <tr>
+                        <td>MySQL</td>
+                    </tr>
+                    <tr>
+                        <td>MongoDB</td>
+                    </tr>
+                    <tr>
+                        <td>IBM DB2</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="table-column">
+                <table>
+                    <tr>
+                        <th>Frameworks</th>
+                    </tr>
+                    <tr>
+                        <td>Django</td>
+                    </tr>
+                    <tr>
+                        <td>Angular</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="table-column">
+                <table>
+                    <tr>
+                        <th>Other technologies</th>
+                    </tr>
+                    <tr>
+                        <td>Git</td>
+                    </tr>
+                    <tr>
+                        <td>Bash</td>
+                    </tr>
+                    <tr>
+                        <td>Jira</td>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td>Node.js</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+    <hr id="projects">
+    <section class="projects-main-container">
+        <div class="section-title">
+            Projects
+        </div>
+        <div class="proj-container">
+            <div class="card" style="width: 18rem;">
+                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <div class="card-body">
+                <h5 class="card-title">AmimaLive</h5>
+                <p class="card-text">
+                    <div class="card-tags">
+                        <button type="button" class="btn btn-outline-primary btn-sm">Angular.js</button>
+                        <button type="button" class="btn btn-outline-secondary btn-sm">Express.js</button>
+                        <button type="button" class="btn btn-outline-success btn-sm">TypeScript</button>
+                        <button type="button" class="btn btn-outline-danger btn-sm">MongoDB</button>
+                        <button type="button" class="btn btn-outline-warning btn-sm">HTML/CSS</button>
+                        <button type="button" class="btn btn-outline-info btn-sm">Git</button>
+                        <button type="button" class="btn btn-outline-dark btn-sm">Jira</button>
+                    </div>
+                    <ul>
+                        <li>Designed and developed a feature on a full-stack web application</li>
+                        <li>Implemented a feature to segregate posts based on the topic/category using APIs</li>
+                        <li>Incorporated support for both existing and new posts, and store the information on MongoDB Compass</li>
+                        <li>Unit tested and debugged across 30 unique inputs in a team of 2</li>
+                        <li>Provided assistance in UI design, testing of mobile application, and the release of iOS application</li>
+                    </ul>
+                </p>
+                <a href="https://www.amimalive.com" target="_blank" class="btn btn-primary">View Project</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <div class="card-body">
+                <h5 class="card-title">Password Generator</h5>
+                <p class="card-text">
+                    <div class="card-tags">
+                        <button type="button" class="btn btn-outline-primary btn-sm">Django</button>
+                        <button type="button" class="btn btn-outline-secondary btn-sm">Python</button>
+                        <button type="button" class="btn btn-outline-success btn-sm">JavaScript</button>
+                        <button type="button" class="btn btn-outline-warning btn-sm">HTML/CSS</button>
+                        <button type="button" class="btn btn-outline-info btn-sm">Git</button>
+                    </div>
+                    <ul>
+                        <li>Designed and developed a web application using Django as frontend</li>
+                        <li>Implemented an application to generate random password based on user's requirements</li>
+                        <li>Incorporated the concept of shuffling to increase the security of the password</li>
+                        <li>Unit tested and debugged across different security requirements</li>
+                    </ul>
+                </p>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <a href="/projects/generator/" class="btn btn-primary">View Project</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>  
+    </section>
+<!-- </div> -->
+{% endblock %}
