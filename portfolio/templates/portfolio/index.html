@@ -8,7 +8,7 @@
         I'm <span class="home-bold">Kartik Sharma</span>
         <br>
         <span class="home-img-wrapper">
-            <img class="home-img" src="{% static 'portfolio/img/lion.jpg' %}">
+            <img class="home-img" src="{% static 'portfolio/img/me.jpeg' %}">
         </span>
         <div>
             <a class="home-social" href="https://www.linkedin.com/in/kartik-sharma2001/">
@@ -45,42 +45,73 @@
         <div class="section-title">
             Education
         </div>
-        <div class="flex-container">
-            <div class="item">
-                <img src="{% static 'portfolio/img/McMaster_University_logo.svg' %}">
-            </div>
-            <div class="item boxed">
-                <div class="education-description">
-                    <div class="padding-head">
-                        <div class="head-name">
-                            McMaster University
-                        </div>
-                        <div class="grey-size">
-                            Hamilton, ON, Canada
+        <div class="education-body">
+            <div class="timeline">
+                <div class="outer">
+                    <div class="education-card">
+                        <div class="education-info">
+                            <h3 class="education-title"></h3>
+                            <div class="education-description">
+                                <div class="padding-head">
+                                    <div class="head-name">
+                                        McMaster University
+                                    </div>
+                                    <div class="grey-size">
+                                        Hamilton, ON, Canada
+                                    </div>
+                                </div>
+                                <div class="padding-head">
+                                    <div class="education-size">
+                                        Bachelor of Applied Science (B.A.Sc.),
+                                        <br>
+                                        Honours Computer Science Co-op
+                                    </div>
+                                    <br>
+                                    <div class="data-size">
+                                        September 2020 - June 2025
+                                    </div>
+                                </div>
+                
+                                <div class="padding-head-more">
+                                    <div class="education-size">
+                                        Clubs:
+                                    </div>
+                                    <div class="data-size">
+                                        <ul>
+                                            <li>Google DSC - Google Developer Student Club</li>
+                                            <li>McMaster Artificial Intelligence Society</li>
+                                        </ul>
+                                    </div> 
+                                </div>    
+                            </div>
                         </div>
                     </div>
-                    <div class="padding-head">
-                        <div class="education-size">
-                            Bachelor of Applied Science - BASc, Computer Science
-                        </div>
-        
-                        <div class="data-size">
-                            September 2020 - June 2025
+
+                    <div class="education-card">
+                        <div class="education-info">
+                            <h3 class="education-title"></h3>
+                            <div class="education-description">
+                                <div class="padding-head">
+                                    <div class="head-name">
+                                        Delhi Public School (FAIPS-DPS)
+                                    </div>
+                                    <div class="grey-size">
+                                        Al-Ahmadi, Kuwait
+                                    </div>
+                                </div>
+                                <div class="padding-head">
+                                    <div class="education-size">
+                                        High School Diploma
+                                    </div>
+                    
+                                    <div class="data-size">
+                                        Graduated: June 2020
+                                    </div>
+                                </div>  
+                            </div>
                         </div>
                     </div>
-    
-                    <div class="padding-head-more">
-                        <div class="education-size">
-                            Clubs:
-                        </div>
-                        <div class="data-size">
-                            <ul>
-                                <li>Google DSC - Google Developer Student Clubs</li>
-                                <li>McMaster Artificial Intelligence Society</li>
-                            </ul>
-                        </div> 
-                    </div>    
-                </div>        
+                </div>
             </div>
         </div>
     </section>
@@ -209,7 +240,7 @@
                 </div>
             </div>
             <div class="card" style="width: 18rem;">
-                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <img class="card-img-top" src="{% static 'portfolio/img/password.png' %}" alt="Card image cap">
                 <div class="card-body">
                 <h5 class="card-title">Password Generator</h5>
                 <p class="card-text">
@@ -232,23 +263,37 @@
                 <br>
                 <br>
                 <br>
-                <a href="/projects/generator/" class="btn btn-primary">View Project</a>
+                <a href="/projects/generator/" target="_blank" class="btn btn-primary">View Project</a>
                 </div>
             </div>
             <div class="card" style="width: 18rem;">
-                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
+                <img class="card-img-top" src="{% static 'portfolio/img/Sudoku.png' %}" alt="Card image cap">
                 <div class="card-body">
-                <h5 class="card-title">Card title</h5>
-                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                <a href="#" class="btn btn-primary">Go somewhere</a>
-                </div>
-            </div>
-            <div class="card" style="width: 18rem;">
-                <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
-                <div class="card-body">
-                <h5 class="card-title">Card title</h5>
-                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                <a href="#" class="btn btn-primary">Go somewhere</a>
+                <h5 class="card-title">Sudoku Solver</h5>
+                <p class="card-text">
+                    <div class="card-tags">
+                        <button type="button" class="btn btn-outline-secondary btn-sm">Python</button>
+                        <button type="button" class="btn btn-outline-info btn-sm">Git</button>
+                    </div>
+                    <br>
+                    <br>
+                    <br>
+                    <ul>
+                        <li>Designed and developed a CLI Sudoku solver using object-oriented programming principles</li>
+                        <li>Used a backtracking algorithm to solve the entire board</li>
+                        <li>Unit tested and debugged the algorithm across 50 unique inputs (boards)</li>
+                    </ul>
+                </p>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <a href="https://github.com/ksh01/Sudoku_Solver" target="_blank" class="btn btn-primary">View Project</a>
                 </div>
             </div>
         </div>  

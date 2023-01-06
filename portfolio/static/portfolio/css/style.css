@@ -45,7 +45,6 @@
 
 .projects-main-container{
     font-family: "Poppins", Arial, 'Source Sans Pro';
-    /* display: flex; */
     margin: 5%;
     margin-top: 2%;
 }
@@ -53,11 +52,11 @@
 
 .section-title{
     color: #0a66c2;
+    font-family: Arial, Helvetica, sans-serif;
     text-align: center;
-    font-weight: bold;
-    text-decoration: underline;
+    font-weight: 700;
     padding-bottom: 2em;
-    font-size: 35px;
+    font-size: 36px;
 
 }
 
@@ -89,7 +88,7 @@
     padding: 5px;
 }
 
-@media screen and (max-width: 900px) {
+@media (max-width: 900px) {
     .table-column {
       width: 100%;
     }
@@ -167,6 +166,7 @@ tr:nth-child(even) {
 
 .education-description{
     text-align: left;
+    margin-left: 5%;
 }
 
 .boxed{
@@ -221,4 +221,94 @@ section:before {
     height: 40px;
     content: "";
     display:block;
+}
+
+:root {
+  --primary-color: #fff; /* try #212121 also for dark mode */
+  --background-color: #212121;
+  --font: sans-serif;
+}
+
+/* * {
+  margin: 0;
+  padding: 0;
+} */
+
+.education-body {
+  display: flex;
+  justify-content: center;
+}
+
+/* Timeline Container */
+.timeline {
+  background: var(--primary-color);
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* Outer Layer with the timeline border */
+.outer {
+  border-left: 2px solid #333;
+}
+
+/* Card container */
+.education-card {
+  position: relative;
+  margin: 0 0 20px 20px;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: none;
+  outline-color: #212121;
+  outline-style: solid;
+}
+
+/* Information about the timeline */
+.education-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Title of the card */
+.education-title {
+  color: rgb(43, 137, 238);
+  position: relative;
+}
+
+/* Timeline dot  */
+.education-title::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: white;
+  border-radius: 999px;
+  left: -36px;
+  border: 3px solid rgb(43, 137, 238);
+}
+
+@media (max-width:766px){
+    #large-nav{
+        display: none !important;
+    }
+    #large-nav > nav{
+        box-shadow: none;
+    }
+    .home-main-container{
+        text-align: center;
+        font-family: 'Poppins', sans-serif;
+        font-size: 40px;
+        display: inline-flexbox;
+        margin: 5%;
+    }
+}
+
+@media (min-width:767px){
+    #small-nav{
+        display: none !important;
+    }
+    #small-nav > nav{
+        box-shadow: none;
+        outline: none;
+    }
 }
