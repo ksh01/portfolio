@@ -26,7 +26,8 @@ SECRET_KEY = 'django-insecure-hz**zri10vps9pg5a8olbnbl#0u*u2q=9%p#xqx=l3u(z9(vn0
 DEBUG = False
 
 ALLOWED_HOSTS = [
-    '127.0.0.1'
+    '127.0.0.1',
+    'myport.herokuapp.com',
 ]
 
 
