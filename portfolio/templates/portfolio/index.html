@@ -11,13 +11,13 @@
             <img class="home-img" src="{% static 'portfolio/img/me.jpeg' %}">
         </span>
         <div>
-            <a class="home-social" href="https://www.linkedin.com/in/kartik-sharma2001/">
+            <a class="home-social" target="_blank" href="https://www.linkedin.com/in/kartik-sharma2001/">
                 <i class="fa-brands fa-linkedin"></i>
             </a>
-            <a class="home-social" href="https://github.com/ksh01">
+            <a class="home-social" target="_blank" href="https://github.com/ksh01">
                 <i class="fa-brands fa-square-github"></i>
             </a>
-            <a class="home-social" href="https://google.com/">
+            <a class="home-social" target="_blank" href="{% static 'portfolio/assets/kartik_sharma.pdf' %}"">
                 <i class="fa-solid fa-file-arrow-down"></i>
             </a>
         </div>
@@ -31,12 +31,15 @@
         <div class="about-row">
             <div class="about-column">
                 <p class="about-content">
-                    I am a Developer. I am an undergraduate student in my third year pursuing a degree in Computer Science with CO-OP at McMaster University, Canada.
+                    I am an undergraduate student in my third year pursuing a degree in Computer Science with CO-OP at McMaster University, Canada.
                 </p>
             </div>
             
             <div class="about-column">
-                Hi
+                <a target="_blank" href="{% static 'portfolio/assets/kartik_sharma.pdf' %}">
+                    <button type="button" class="btn btn-lg btn-primary rounded-pill">Download CV</button>
+                </a>
+                
             </div>
         </div>
     </section>
