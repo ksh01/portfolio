@@ -1,1 +1,2 @@
-web: gunicorn myport.wsgi --log-file -
+release: python manage.py migrate
+web: gunicorn personal_portfolio.wsgi
