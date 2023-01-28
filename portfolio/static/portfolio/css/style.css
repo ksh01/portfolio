@@ -312,3 +312,7 @@ section:before {
         outline: none;
     }
 }
+
+.about-content-center{
+    text-align: center;
+}
