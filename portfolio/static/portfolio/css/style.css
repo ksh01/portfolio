@@ -255,11 +255,10 @@ section:before {
 .education-card {
   position: relative;
   margin: 0 0 20px 20px;
-  padding: 10px;
-  border-radius: 8px;
+  padding: 8px;
+  border-radius: 20px !important;
   max-width: none;
-  outline-color: #212121;
-  outline-style: solid;
+  border: #212121 solid 2px;
 }
 
 /* Information about the timeline */
@@ -301,6 +300,18 @@ section:before {
         display: inline-flexbox;
         margin: 5%;
     }
+    .home-bold{
+        font-size: 2.2rem;
+        font-weight: bold;
+        color: rgb(43, 137, 238);
+    }
+    .home-main-container{
+        text-align: center;
+        font-family: 'Poppins', sans-serif;
+        font-size: 2.2rem;
+        display: inline-flexbox;
+        margin: 5%;
+    }
 }
 
 @media (min-width:767px){
@@ -315,4 +326,9 @@ section:before {
 
 .about-content-center{
     text-align: center;
+}
+
+.card-text > ul > li {
+    position: relative;
+    left: -11.5px;
 }

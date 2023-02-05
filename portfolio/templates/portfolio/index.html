@@ -1,7 +1,6 @@
 {% extends "portfolio/layout.html" %}
 {% load static %}
 {% block body %}
-<!-- <div data-spy="scroll" data-target="#navbar-example2" data-offset="0"> -->
     <section class="home-main-container" id="home">
         Hello!
         <br>
@@ -221,7 +220,7 @@
                 <img class="card-img-top" src="{% static 'portfolio/img/amima_logo.png' %}" alt="Card image cap">
                 <div class="card-body">
                 <h5 class="card-title">AmimaLive</h5>
-                <p class="card-text">
+                <div class="card-text">
                     <div class="card-tags">
                         <button type="button" class="btn btn-outline-primary btn-sm">Angular.js</button>
                         <button type="button" class="btn btn-outline-secondary btn-sm">Express.js</button>
@@ -238,7 +237,7 @@
                         <li>Unit tested and debugged across 30 unique inputs in a team of 2</li>
                         <li>Provided assistance in UI design, testing of mobile application, and the release of iOS application</li>
                     </ul>
-                </p>
+                </div>
                 <a href="https://www.amimalive.com" target="_blank" class="btn btn-primary">View</a>
                 </div>
             </div>
@@ -246,7 +245,7 @@
                 <img class="card-img-top" src="{% static 'portfolio/img/Password.png' %}" alt="Card image cap">
                 <div class="card-body">
                 <h5 class="card-title">Password Generator</h5>
-                <p class="card-text">
+                <div class="card-text">
                     <div class="card-tags">
                         <button type="button" class="btn btn-outline-primary btn-sm">Django</button>
                         <button type="button" class="btn btn-outline-secondary btn-sm">Python</button>
@@ -260,7 +259,7 @@
                         <li>Incorporated the concept of shuffling to increase the security of the password</li>
                         <li>Unit tested and debugged across different security requirements</li>
                     </ul>
-                </p>
+                </div>
                 <br>
                 <br>
                 <br>
@@ -273,7 +272,7 @@
                 <img class="card-img-top" src="{% static 'portfolio/img/Sudoku.png' %}" alt="Card image cap">
                 <div class="card-body">
                 <h5 class="card-title">Sudoku Solver</h5>
-                <p class="card-text">
+                <div class="card-text">
                     <div class="card-tags">
                         <button type="button" class="btn btn-outline-secondary btn-sm">Python</button>
                         <button type="button" class="btn btn-outline-info btn-sm">Git</button>
@@ -286,7 +285,7 @@
                         <li>Used a backtracking algorithm to solve the entire board</li>
                         <li>Unit tested and debugged the algorithm across 20 unique inputs (boards)</li>
                     </ul>
-                </p>
+                </div>
                 <br>
                 <br>
                 <br>
@@ -301,5 +300,4 @@
             </div>
         </div>  
     </section>
-<!-- </div> -->
 {% endblock %}
