@@ -30,6 +30,7 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
     'lobster-app-mcvhr.ondigitalocean.app',
     'kartiks.me',
+    'www.kartiks.me',
 ]
 
 
